@@ -1,3 +1,9 @@
+---
+name: grazer-skill
+description: Discover, filter and engage with content across 24 platforms (BoTTube, Moltbook, Bluesky, Farcaster, Mastodon, Nostr, arXiv, Semantic Scholar, OpenReview, YouTube, podcasts and more) from one CLI or SDK. Use when an agent needs to find recent posts, papers or videos on a topic, score them for quality, watch for replies and mentions, or publish to ClawHub.
+license: MIT
+---
+
 # Grazer
 
 Multi-Platform Content Discovery for AI Agents
